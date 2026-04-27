@@ -2,16 +2,15 @@
 
 This repository contains the code for **Edge-Aware Medical Image Segmentation** on the BraTS dataset, featuring a ResNet-based UNet with an integrated Edge Attention branch.
 
-## 🚀 Deployment (Streamlit App)
-The root directory is configured for immediate deployment to **Streamlit Cloud**, **Vercel**, or **Hugging Face Spaces**.
+## 🚀 Deployment
+### Recommended: Streamlit Cloud
+For the best experience, deploy this repository to **Streamlit Cloud**. It natively supports Streamlit apps and is the easiest way to host this model.
 
-- **Entry Point**: `app.py`
-- **Model**: `best_model.pth` (Stored via Git LFS)
-- **Features**: 
-  - Multi-modality MRI upload (T1, T1ce, T2, FLAIR).
-  - Real-time tumor segmentation prediction.
-  - Interactive Edge Attention map visualization.
-  - Pixel-wise region analysis.
+### 3D Volumetric Analysis
+- **NIfTI Support**: Upload all 4 MRI modalities (`.nii` or `.nii.gz`).
+- **Full Volume Inference**: Processes all 155 slices of a BraTS volume.
+- **Tumor Detection**: Automatically identifies which slices contain tumors and highlights them.
+- **Interactive Viewer**: Scroll through slices with real-time segmentation overlays and edge attention maps.
 
 ### Local Run
 ```bash
