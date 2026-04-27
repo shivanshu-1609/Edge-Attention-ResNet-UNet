@@ -148,11 +148,11 @@ dmypy.json
 cython_debug/
 
 # Project Specific
-data/
-outputs/
-inference_outputs/
-evaluation_metrics/
-*.pth
+training/data/
+training/outputs/
+training/inference_outputs/
+training/evaluation_metrics/
+# *.pth  <-- Commented out to allow LFS tracking of best_model.pth
 *.pt
 *.h5
 *.zip
